@@ -69,7 +69,7 @@ public class SecurityConfig {
 
         configuration.setAllowedOrigins(
                 List.of("http://localhost:5173",
-                        "https://kirana-store-bqb9.onrender.com")
+                        "https://kirana-store-topaz.vercel.app")
         );
 
         configuration.setAllowedMethods(
